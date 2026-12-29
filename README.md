@@ -47,3 +47,23 @@ Actual hosted browser checks all49 source/output SVG cell geometry, computed fil
 
 ## Original work
 Official Framer [Quadro Studio](https://www.framer.com/marketplace/templates/quadro-studio/) public listing informed broad editorial graphic portfolio hierarchy only. All original silhouettes, SVG plates, source, layout and narrative were authored independently. No copied logos, historic motifs, proprietary assets/fonts, real clients, physical offset, measurements, fabrication, audio, licensing grant, release or registry publication.
+
+## Verified launch evidence (2026-12-29 UTC)
+
+**Live:** [Offset bench](https://brajesh31-dev.github.io/silhouette-offset-studio/bench.html) · [Motif archive](https://brajesh31-dev.github.io/silhouette-offset-studio/work.html)
+
+The initial complete source snapshot was commit `29b38f17a8ad7d57f64c50cb932ac622e09feed6` (36 files, 82,510 bytes). Its complete manifest was checked by path, Git mode, byte size and blob SHA. The following are completed runs of that exact source revision, not promises or decorative badges:
+
+| Check | Observed result |
+| --- | --- |
+| [Pages verification and deployment](https://github.com/brajesh31-dev/silhouette-offset-studio/actions/runs/52563936780) | Passed Node model tests, eight Chromium journeys and deployment |
+| [CodeQL analysis](https://github.com/brajesh31-dev/silhouette-offset-studio/actions/runs/52563936987) | Passed JavaScript/TypeScript and Actions; analysis results uploaded |
+| Independent bitwise oracle | 9,120 transformed grids, 446,880 exact output bits and 54,720 exact topology metrics matched |
+| Live interaction | Native Space toggling, retained cell focus, isolated draft, Apply, Undo, empty erosion and Islands archive preset verified |
+| Repository health | Main only, no open issues or pull requests; zero open CodeQL, Dependabot, malware and secret-scanning alerts at the verification time |
+
+### Reading a topology receipt
+
+The cells are pixels in an artificial binary matrix; the reported edge total counts exposed unit edges rather than measuring a physical object. For example, the 13-cell Arch source has 28 exposed edges and one connected component. Its cross-dilation result has 39 filled cells, 36 edges and one component. A draft edit at the upper-left must not change either applied diagram until Apply is pressed. Once the square kernel and two passes are applied to that edit, the 14-cell source has two components and the result is a full 49-cell grid with 28 exposed edges and one component. Undo restores the prior source and operator. Erosion of the original Arch with the cross kernel results in an empty grid; the receipt must read 0/0/0 rather than stale values. Loading Islands from the archive generates a distinct 11-cell source with three components and a 34-cell result with one component.
+
+The galleries and solver run locally in the browser with no authentication, background service, runtime package dependency, personal data collection, physical modeling or audio. Source-only publication; no npm or independent package/release is implied. See [verification details](docs/TESTING.md) for the precise distinction between hosted and manual checks.
