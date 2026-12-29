@@ -1,0 +1,2 @@
+# Contributing
+Keep all motifs independently authored and purely digital. Do not import protected logos, imagery, physical construction or cutting designs. Preserve exact finite boundary behavior and independent operation/topology tests plus actual SVG browser checks. Keep native controls, focus retention and text receipts. Run model and browser tests before proposing changes. No release or license authority implied.
