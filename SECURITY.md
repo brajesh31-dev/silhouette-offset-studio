@@ -1,0 +1,2 @@
+# Security
+The model validates a bounded 7×7 binary grid, allowlisted motif/operator/kernel and bounded steps. SVG uses namespaced DOM and internally derived numeric attributes, text uses textContent. No accounts, credentials, storage, uploads, personal data or external runtime calls. Report reproducible concerns via repository security reporting if available or minimal issue without secrets. Include commit/browser/artificial state. Pinned tooling and scoped workflow permissions used; no exhaustive security claim.
