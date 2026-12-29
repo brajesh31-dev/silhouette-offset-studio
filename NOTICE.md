@@ -1,0 +1,2 @@
+# Original work and limits
+Silhouette Offset Studio is fictional. Independent binary motifs, original SVG plates, source and narrative were authored for this project. Official Framer Quadro Studio listing informed broad editorial hierarchy only; no source, exact layout, logo, media, text or font copied. No physical measurement, construction, fabrication, client claims, transactions, audio, license grant, releases or package publication.
